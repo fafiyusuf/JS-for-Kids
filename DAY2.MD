@@ -66,7 +66,7 @@ JavaScript answers with:
 ### Comparison Symbols
 - `>` means greater than
 - `<` means less than
-- `==` means equal to
+- `==` means equal to 
 - `!=` means not equal to
 
 Example questions:

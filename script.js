@@ -13,8 +13,8 @@ console.log("Hello, JavaScript!");
 
 // // // 2️⃣ JavaScript can do math
 console.log(5 + 3);
-// console.log(10 * 2);
 
+// console.log(10 * 2);
 // // // 3️⃣ JavaScript can store data
 let name = "Yohana";
 let age = 9;
